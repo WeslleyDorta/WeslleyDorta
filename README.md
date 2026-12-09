@@ -13,6 +13,14 @@ Tenho foco em:
 
 ---
 
+## 🧠 IA & LLMs — o que estou construindo agora
+
+- 📊 **[kaggle-ptbr-lab](https://github.com/WeslleyDorta/kaggle-ptbr-lab)** — Benchmarks abertos em PT-BR pra LLMs e embeddings no Kaggle (P1–P4, GPU gratuita)
+- 📺 **[NOCtv](https://github.com/WeslleyDorta/NOCtv)** — Dashboard NOC self-hosted pra TV, com LibreNMS, Zabbix e Prometheus
+- 🏅 Kaggle Contributor — 10 badges, perfil [wdservercentral](https://www.kaggle.com/wdservercentral)
+
+---
+
 ## 🚀 Conecte-se comigo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0E76A8)](https://www.linkedin.com/in/weslley-dorta-168420180/) 
