@@ -58,6 +58,6 @@ I reproduce the problem before commenting, test the fix and keep the scope small
 
 <sub>Pico does the rounds. The snake eats the contributions. Everyone on their own shift.</sub>
 
-<sub>Também falo português 🇧🇷</sub>
+<sub>Native Portuguese (PT-BR) 🇧🇷</sub>
 
 </div>
