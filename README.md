@@ -8,6 +8,14 @@
 
 </div>
 
+```text
+weslley@noc:~$ status
+infraestrutura .... online
+automação ......... rodando
+IA aplicada ....... onde faz sentido
+Pico .............. de ronda 🤖
+```
+
 Trabalho com TI há mais de 13 anos, de suporte a infraestrutura, redes e automação. Hoje construo sistemas com Python e IA que substituem trabalho manual e soluções pagas, e contribuo com open source.
 
 > Fui criar meu portfólio e acabei colocando quem visita de plantão. Abre o [site](https://weslleydorta.pages.dev), entra no terminal e digita `jogar`. O Pico vai precisar de uma mão.
