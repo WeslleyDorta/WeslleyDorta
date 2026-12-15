@@ -31,7 +31,7 @@ I've worked in IT for over 13 years, from support to infrastructure, networks an
 
 I reproduce the problem before commenting, test the fix and keep the scope small.
 
-- **Navidrome** — [PR #6745](https://github.com/navidrome/navidrome/pull/6745), absolute timing in Apple TTML lyrics, merged
+- **Navidrome** — [PR #6745](https://github.com/navidrome/navidrome/pull/6745), absolute timing in Apple TTML lyrics, merged on Dec 15, 2026
 - **Bazarr** — [#3821](https://github.com/morpheus65535/bazarr/issues/3821), pt-BR profile falling back to pt-PT 🇧🇷
 - **Jellyfin** — [#18943](https://github.com/jellyfin/jellyfin/issues/18943), config wiped on full disk
 - **Graphiti** — [#2334](https://github.com/getzep/graphiti/issues/2334) · **Hermes Agent** — [#170418](https://github.com/NousResearch/hermes-agent/issues/170418)
