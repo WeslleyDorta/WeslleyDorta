@@ -1,50 +1,50 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&width=720&lines=Weslley+Dorta;infraestrutura+de+p%C3%A9%2C+automa%C3%A7%C3%A3o+rodando;IA+aplicada+onde+faz+sentido" alt="Weslley Dorta — infraestrutura, automação e IA aplicada" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&width=720&lines=Weslley+Dorta;infrastructure+up%2C+automation+running;applied+AI+where+it+makes+sense" alt="Weslley Dorta — infrastructure, automation and applied AI" />
 
-**Analista de TI | Engenharia da Computação | Infraestrutura e Cloud | IA aplicada**
+**IT Analyst | Computer Engineering | Infrastructure & Cloud | Applied AI**
 
-[🌐 Portfólio interativo](https://weslleydorta.pages.dev) · [💼 LinkedIn](https://www.linkedin.com/in/weslley-dorta/) · 📍 Jundiaí, SP
+[🌐 Interactive portfolio](https://weslleydorta.pages.dev) · [💼 LinkedIn](https://www.linkedin.com/in/weslley-dorta/) · 📍 Jundiaí, SP, Brazil
 
 </div>
 
 ```text
 weslley@noc:~$ status
-infraestrutura .... online
-automação ......... rodando
-IA aplicada ....... onde faz sentido
-Pico .............. de ronda 🤖
+infrastructure .... online
+automation ........ running
+applied AI ........ where it makes sense
+Pico .............. on patrol 🤖
 ```
 
-Trabalho com TI há mais de 13 anos, de suporte a infraestrutura, redes e automação. Hoje construo sistemas com Python e IA que substituem trabalho manual e soluções pagas, e contribuo com open source.
+I've worked in IT for over 13 years, from support to infrastructure, networks and automation. These days I build systems with Python and AI that replace manual work and paid solutions, and I contribute to open source.
 
-> Fui criar meu portfólio e acabei colocando quem visita de plantão. Abre o [site](https://weslleydorta.pages.dev), entra no terminal e digita `jogar`. O Pico vai precisar de uma mão.
+> I set out to build my portfolio and ended up putting every visitor on call. Open the [site](https://weslleydorta.pages.dev), go to the terminal and type `jogar`. Pico will need a hand.
 
-## 🧪 Projetos
+## 🧪 Projects
 
-| Projeto | O que é |
+| Project | What it is |
 |---|---|
-| **[kaggle-ptbr-lab](https://github.com/WeslleyDorta/kaggle-ptbr-lab)** | Laboratório público de testes com LLMs em português: modelos pequenos, técnicas de engenharia e stacks de desenvolvimento, com resultados publicados e código para usar na sua IA. Foco em dado que não pode sair da empresa, por LGPD, contrato ou sigilo. |
-| **[NOCtv](https://github.com/WeslleyDorta/NOCtv)** | Painel de observabilidade self-hosted para TV: mapa de rede, topologia de switch, checagem de serviços e saúde de containers. Conecta em LibreNMS, Zabbix ou Prometheus. |
+| **[kaggle-ptbr-lab](https://github.com/WeslleyDorta/kaggle-ptbr-lab)** | Public lab testing LLMs in Portuguese: small models, engineering techniques and development stacks, with published results and code to use in your own AI. Focused on data that can't leave the company, for LGPD, contract or confidentiality reasons. |
+| **[NOCtv](https://github.com/WeslleyDorta/NOCtv)** | Self-hosted NOC dashboard for TVs: network maps, switch topology, service checks and Docker health. Connects to LibreNMS, Zabbix or Prometheus. |
 
-## 🤝 Contribuições open source
+## 🤝 Open source contributions
 
-Reproduzo o problema antes de comentar, testo a correção e mantenho o escopo pequeno.
+I reproduce the problem before commenting, test the fix and keep the scope small.
 
-- **Navidrome** — [PR #6745](https://github.com/navidrome/navidrome/pull/6745), timing absoluto em letras TTML da Apple
-- **Bazarr** — [#3821](https://github.com/morpheus65535/bazarr/issues/3821), perfil pt-BR caindo para pt-PT 🇧🇷
-- **Jellyfin** — [#18943](https://github.com/jellyfin/jellyfin/issues/18943), configuração zerada com disco cheio
+- **Navidrome** — [PR #6745](https://github.com/navidrome/navidrome/pull/6745), absolute timing in Apple TTML lyrics, merged
+- **Bazarr** — [#3821](https://github.com/morpheus65535/bazarr/issues/3821), pt-BR profile falling back to pt-PT 🇧🇷
+- **Jellyfin** — [#18943](https://github.com/jellyfin/jellyfin/issues/18943), config wiped on full disk
 - **Graphiti** — [#2334](https://github.com/getzep/graphiti/issues/2334) · **Hermes Agent** — [#170418](https://github.com/NousResearch/hermes-agent/issues/170418)
-- **Mem0, Actual Budget, Uptime Kuma** — reproduções e comentários nas issues dos projetos
+- **Mem0, Actual Budget, Uptime Kuma** — reproductions and comments on project issues
 
 <details>
-<summary><b>🛠️ O que eu faço</b> — clica para abrir</summary>
+<summary><b>🛠️ What I do</b> — click to open</summary>
 
-- **Infraestrutura e redes:** Linux e Windows, virtualização, Active Directory, segmentação, VPN e diagnóstico de falhas
-- **Observabilidade:** alertas e métricas com Zabbix, Grafana e Prometheus
-- **Automação e desenvolvimento:** Python, Docker e integrações via API
-- **Cloud e dados:** Oracle Cloud, AWS, Azure e Microsoft 365
-- **IA aplicada:** modelos locais e em nuvem, agentes, RAG e automação de rotinas com validação humana onde o erro custa caro
+- **Infrastructure & networks:** Linux and Windows, virtualization, Active Directory, segmentation, VPNs and failure diagnosis
+- **Observability:** alerts and metrics with Zabbix, Grafana and Prometheus
+- **Automation & development:** Python, Docker and API integrations
+- **Cloud & data:** Oracle Cloud, AWS, Azure and Microsoft 365
+- **Applied AI:** local and cloud models, agents, RAG and routine automation with human validation where mistakes are expensive
 
 </details>
 
@@ -53,9 +53,11 @@ Reproduzo o problema antes de comentar, testo a correção e mantenho o escopo p
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WeslleyDorta/WeslleyDorta/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WeslleyDorta/WeslleyDorta/output/snake.svg" />
-  <img alt="Snake comendo meu gráfico de contribuições" src="https://raw.githubusercontent.com/WeslleyDorta/WeslleyDorta/output/snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/WeslleyDorta/WeslleyDorta/output/snake.svg" />
 </picture>
 
-<sub>O Pico faz a ronda. A snake come as contribuições. Cada um no seu plantão.</sub>
+<sub>Pico does the rounds. The snake eats the contributions. Everyone on their own shift.</sub>
+
+<sub>Também falo português 🇧🇷</sub>
 
 </div>
