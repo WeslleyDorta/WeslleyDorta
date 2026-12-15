@@ -1,101 +1,61 @@
-# Weslley Dorta 👨‍💻
+<div align="center">
 
-Fala! Eu sou o Weslley Dorta, atuo com **Infraestrutura de TI, Redes e Automação** em ambiente corporativo/industrial, e sou **formado em Engenharia da Computação**.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&width=720&lines=Weslley+Dorta;infraestrutura+de+p%C3%A9%2C+automa%C3%A7%C3%A3o+rodando;IA+aplicada+onde+faz+sentido" alt="Weslley Dorta — infraestrutura, automação e IA aplicada" />
 
-Atualmente executo soluções de infraestrutura, garantindo **alta disponibilidade, segurança e evolução contínua dos ambientes**.
+**Analista de TI | Engenharia da Computação | Infraestrutura e Cloud | IA aplicada**
 
-Tenho foco em:
-- 🔧 Infraestrutura e redes corporativas
-- ⚙️ Automação de processos em TI
-- 📊 Monitoramento e observabilidade
-- ☁️ Ambientes híbridos (on-premise + cloud)
-- 🚀 Otimização e melhoria contínua de ambientes
+[🌐 Portfólio interativo](https://weslleydorta.pages.dev) · [💼 LinkedIn](https://www.linkedin.com/in/weslley-dorta/) · 📍 Jundiaí, SP
 
----
+</div>
 
-## 🧠 IA & LLMs — o que estou construindo agora
+```text
+weslley@noc:~$ status
+infraestrutura .... online
+automação ......... rodando
+IA aplicada ....... onde faz sentido
+Pico .............. de ronda 🤖
+```
 
-- 📊 **[kaggle-ptbr-lab](https://github.com/WeslleyDorta/kaggle-ptbr-lab)** — Benchmarks abertos em PT-BR pra LLMs e embeddings no Kaggle (P1–P4, GPU gratuita)
-- 📺 **[NOCtv](https://github.com/WeslleyDorta/NOCtv)** — Dashboard NOC self-hosted pra TV, com LibreNMS, Zabbix e Prometheus
-- 🏅 Kaggle Contributor — 10 badges, perfil [wdservercentral](https://www.kaggle.com/wdservercentral)
+Trabalho com TI há mais de 13 anos, de suporte a infraestrutura, redes e automação. Hoje construo sistemas com Python e IA que substituem trabalho manual e soluções pagas, e contribuo com open source.
 
----
+> Fui criar meu portfólio e acabei colocando quem visita de plantão. Abre o [site](https://weslleydorta.pages.dev), entra no terminal e digita `jogar`. O Pico vai precisar de uma mão.
 
-## 🚀 Conecte-se comigo
+## 🧪 Projetos
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0E76A8)](https://www.linkedin.com/in/weslley-dorta-168420180/) 
-[![Outlook](https://img.shields.io/badge/Outlook-000?style=for-the-badge&logo=microsoft-outlook&logoColor=0078D4)](mailto:weslley_dorta@hotmail.com) 
-[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WeslleyDorta) 
-[![Perfil DIO](https://img.shields.io/badge/DIO-000?style=for-the-badge)](https://www.dio.me/users/weslleydorta)
+| Projeto | O que é |
+|---|---|
+| **[kaggle-ptbr-lab](https://github.com/WeslleyDorta/kaggle-ptbr-lab)** | Laboratório público de testes com LLMs em português: modelos pequenos, técnicas de engenharia e stacks de desenvolvimento, com resultados publicados e código para usar na sua IA. Foco em dado que não pode sair da empresa, por LGPD, contrato ou sigilo. |
+| **[NOCtv](https://github.com/WeslleyDorta/NOCtv)** | Painel de observabilidade self-hosted para TV: mapa de rede, topologia de switch, checagem de serviços e saúde de containers. Conecta em LibreNMS, Zabbix ou Prometheus. |
 
----
+## 🤝 Contribuições open source
 
-## 🧠 Tecnologias & Ferramentas
+Reproduzo o problema antes de comentar, testo a correção e mantenho o escopo pequeno.
 
-### 🔹 Infraestrutura & Redes
-![Windows Server](https://img.shields.io/badge/Windows%20Server-000?style=for-the-badge&logo=windowsserver)
-![Linux](https://img.shields.io/badge/Linux-000?style=for-the-badge&logo=linux)
-![Active Directory](https://img.shields.io/badge/Active%20Directory-000?style=for-the-badge&logo=windows)
-![DNS](https://img.shields.io/badge/DNS-000?style=for-the-badge)
-![DHCP](https://img.shields.io/badge/DHCP-000?style=for-the-badge)
-![VLAN](https://img.shields.io/badge/VLAN-000?style=for-the-badge)
-![STP](https://img.shields.io/badge/STP-000?style=for-the-badge)
-![VPN](https://img.shields.io/badge/VPN-000?style=for-the-badge)
-![Cisco](https://img.shields.io/badge/Cisco-000?style=for-the-badge&logo=cisco)
+- **Navidrome** — [PR #6745](https://github.com/navidrome/navidrome/pull/6745), timing absoluto em letras TTML da Apple
+- **Bazarr** — [#3821](https://github.com/morpheus65535/bazarr/issues/3821), perfil pt-BR caindo para pt-PT 🇧🇷
+- **Jellyfin** — [#18943](https://github.com/jellyfin/jellyfin/issues/18943), configuração zerada com disco cheio
+- **Graphiti** — [#2334](https://github.com/getzep/graphiti/issues/2334) · **Hermes Agent** — [#170418](https://github.com/NousResearch/hermes-agent/issues/170418)
+- **Mem0, Actual Budget, Uptime Kuma** — reproduções e comentários nas issues dos projetos
 
----
+<details>
+<summary><b>🛠️ O que eu faço</b> — clica para abrir</summary>
 
-### 🔹 Automação & Scripts
-![PowerShell](https://img.shields.io/badge/PowerShell-000?style=for-the-badge&logo=powershell)
-![Batch](https://img.shields.io/badge/Batch-000?style=for-the-badge)
-![Task Scheduler](https://img.shields.io/badge/Task%20Scheduler-000?style=for-the-badge)
+- **Infraestrutura e redes:** Linux e Windows, virtualização, Active Directory, segmentação, VPN e diagnóstico de falhas
+- **Observabilidade:** alertas e métricas com Zabbix, Grafana e Prometheus
+- **Automação e desenvolvimento:** Python, Docker e integrações via API
+- **Cloud e dados:** Oracle Cloud, AWS, Azure e Microsoft 365
+- **IA aplicada:** modelos locais e em nuvem, agentes, RAG e automação de rotinas com validação humana onde o erro custa caro
 
----
+</details>
 
-### 🔹 DevOps & Containers
-![Docker](https://img.shields.io/badge/Docker-000?style=for-the-badge&logo=docker)
-![Docker Compose](https://img.shields.io/badge/Docker%20Compose-000?style=for-the-badge)
+<div align="center">
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WeslleyDorta/WeslleyDorta/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WeslleyDorta/WeslleyDorta/output/snake.svg" />
+  <img alt="Snake comendo meu gráfico de contribuições" src="https://raw.githubusercontent.com/WeslleyDorta/WeslleyDorta/output/snake.svg" />
+</picture>
 
-### 🔹 Monitoramento & Observabilidade
-![Zabbix](https://img.shields.io/badge/Zabbix-000?style=for-the-badge)
-![Uptime Kuma](https://img.shields.io/badge/Uptime%20Kuma-000?style=for-the-badge)
+<sub>O Pico faz a ronda. A snake come as contribuições. Cada um no seu plantão.</sub>
 
----
-
-### 🔹 Cloud & Serviços
-![AWS](https://img.shields.io/badge/AWS-000?style=for-the-badge&logo=amazonaws)
-![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-000?style=for-the-badge&logo=oracle)
-![Azure](https://img.shields.io/badge/Azure-000?style=for-the-badge&logo=microsoftazure)
-![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-000?style=for-the-badge&logo=microsoft)
-
----
-
-### 🔹 Banco de Dados
-![SQL Server](https://img.shields.io/badge/SQL%20Server-000?style=for-the-badge&logo=microsoftsqlserver)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=for-the-badge&logo=postgresql)
-
----
-
-## 📊 Projetos e Interesses
-
-- 🔹 Automação de rotinas de TI (backup, limpeza, provisionamento)
-- 🔹 Monitoramento de infraestrutura (Zabbix / Uptime Kuma)
-- 🔹 Ambientes Docker em produção
-- 🔹 Integração entre sistemas e melhoria de processos
-- 🔹 Infraestrutura híbrida e cloud
-
----
-
-## 📈 Status
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=weslleydorta&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF&hide_border=true)
-
-![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=weslleydorta&bg_color=000&border_color=30A3DC&title_color=E94D5F&text_color=FFF)
-
----
-
-💡 Sempre evoluindo, buscando novas tecnologias e aprimorando ambientes de TI com eficiência e organização.
-
-🚀 Obrigado por visitar meu perfil!
+</div>
