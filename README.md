@@ -32,10 +32,10 @@ I've worked in IT for over 13 years, from support to infrastructure, networks an
 I reproduce the problem before commenting, test the fix and keep the scope small.
 
 - **Navidrome** — [PR #6745](https://github.com/navidrome/navidrome/pull/6745), absolute timing in Apple TTML lyrics, merged on Dec 15, 2026
-- **Bazarr** — [#3821](https://github.com/morpheus65535/bazarr/issues/3821), pt-BR profile falling back to pt-PT 🇧🇷
-- **Jellyfin** — [#18943](https://github.com/jellyfin/jellyfin/issues/18943), config wiped on full disk
-- **Graphiti** — [#2334](https://github.com/getzep/graphiti/issues/2334) · **Hermes Agent** — [#170418](https://github.com/NousResearch/hermes-agent/issues/170418)
-- **Mem0, Actual Budget, Uptime Kuma** — reproductions and comments on project issues
+- **Bazarr** — [PR #3834](https://github.com/morpheus65535/bazarr/pull/3834), ASS formatting validation in OpenAI-compatible translations, merged on Dec 19, 2026; [PR #3849](https://github.com/morpheus65535/bazarr/pull/3849), retrying translations without fields newer models reject, merged on Dec 24, 2026
+- **Jellyfin** — [PR #18967](https://github.com/jellyfin/jellyfin/pull/18967), atomic config writes; [PR #19020](https://github.com/jellyfin/jellyfin/pull/19020), skipping embedded image attachments during extraction
+- **Hermes Agent** — four pull requests in review, covering OpenCode base URL normalization, environment scrubbing, title mojibake repair and stale plugin module reload
+- **RomM, Graphiti, Mem0, Actual Budget, Uptime Kuma** — reproductions, validations and comments on project issues
 
 <details>
 <summary><b>🛠️ What I do</b> — click to open</summary>
